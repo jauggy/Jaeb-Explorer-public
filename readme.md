@@ -1,0 +1,1 @@
+This public github repository is for posting issues about the Jaeb Explorer app. The actual code is in a different private repo.
